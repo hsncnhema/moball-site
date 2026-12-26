@@ -6,6 +6,16 @@
 <title>Moball League: 3v3 Hero Arena Football</title>
 <meta name="description" content="Three heroes against three, one enchanted ball, and the first team to ten goals wins.">
 <link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/touch.png">
+<meta name="theme-color" content="#120d0a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moballleague.com/">
+<meta property="og:title" content="Moball League: 3v3 Hero Arena Football">
+<meta property="og:description" content="Three heroes against three, one enchanted ball, and the first team to ten goals wins.">
+<meta property="og:image" content="https://moballleague.com/img/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face { font-family: Cinzel; src: url(img/Cinzel-Bold.ttf); font-weight: 700; font-display: swap; }
 * { box-sizing: border-box; }
@@ -15,8 +25,9 @@ a { color: #f0c670; }
 .top { position: relative; height: 100svh; min-height: 620px; max-height: 1100px; overflow: hidden; background: #120d0a url(img/hall.jpg) 50% 40% / cover; text-align: center; }
 .top::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#120d0ab0 0, #120d0a40 45%, #120d0a00 60%, #120d0a 100%); }
 .words { position: relative; z-index: 2; padding: clamp(24px, 5vh, 56px) 20px 0; text-shadow: 0 2px 14px #000c; }
-.words img { width: clamp(84px, 14vh, 140px); height: auto; display: block; margin: 0 auto 10px; }
-h1 { font-size: clamp(2.3rem, 7vw, 4.8rem); }
+.words img { height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 3px 12px #000a); }
+.words .crest { width: clamp(84px, 14vh, 140px); margin-bottom: 12px; }
+.words .name { width: min(82vw, 46vh, 480px); }
 .words p { margin: 12px auto 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); max-width: 34em; }
 .words .soon { font-family: Cinzel, Georgia, serif; font-weight: 700; color: #fff; }
 .team { position: absolute; z-index: 1; bottom: 0; left: 50%; transform: translateX(-50%); display: flex; justify-content: center; align-items: flex-end; }
@@ -48,7 +59,7 @@ footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 3
 </head>
 <body>
 <header class="top">
-<div class="words"><img src="img/logo.png" alt="" width="360" height="360"><h1>MOBALL LEAGUE</h1>
+<div class="words"><img class="crest" src="img/logo.png" alt="" width="360" height="360"><h1><img class="name" src="img/name.png" alt="Moball League" width="1000" height="317"></h1>
 <p>Three heroes a side. One enchanted ball. First to ten goals.</p>
 <p class="soon">Coming soon to Android and iPhone</p></div>
 <div class="team"><img src="img/seko.png" alt="Seko"><img src="img/ragor.png" alt="Ragor"><img src="img/garran.png" alt="Garran"></div>
