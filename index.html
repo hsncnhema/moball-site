@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moball League: 3v3 Hero Arena Football</title>
+<meta name="description" content="Three heroes against three, one enchanted ball, and the first team to ten goals wins.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<style>
+@font-face { font-family: Cinzel; src: url(img/Cinzel-Bold.ttf); font-weight: 700; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #120d0a; color: #eadfcd; font: 17px/1.6 "Noto Sans", system-ui, sans-serif; }
+h1, h2, h3 { font-family: Cinzel, Georgia, serif; font-weight: 700; color: #f0c670; margin: 0; line-height: 1.1; text-wrap: balance; }
+a { color: #f0c670; }
+.top { position: relative; height: 100svh; min-height: 620px; max-height: 1100px; overflow: hidden; background: #120d0a url(img/hall.jpg) 50% 40% / cover; text-align: center; }
+.top::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#120d0ab0 0, #120d0a40 45%, #120d0a00 60%, #120d0a 100%); }
+.words { position: relative; z-index: 2; padding: clamp(24px, 5vh, 56px) 20px 0; text-shadow: 0 2px 14px #000c; }
+.words img { width: clamp(84px, 14vh, 140px); height: auto; display: block; margin: 0 auto 10px; }
+h1 { font-size: clamp(2.3rem, 7vw, 4.8rem); }
+.words p { margin: 12px auto 0; font-size: clamp(1.05rem, 2.2vw, 1.35rem); max-width: 34em; }
+.words .soon { font-family: Cinzel, Georgia, serif; font-weight: 700; color: #fff; }
+.team { position: absolute; z-index: 1; bottom: 0; left: 50%; transform: translateX(-50%); display: flex; justify-content: center; align-items: flex-end; }
+.team img { height: max(230px, min(48svh, 100svh - 400px, 520px)); width: auto; margin: 0 -5vh; -webkit-mask: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(#000 70%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(#000 70%, transparent); mask-composite: intersect; }
+.team img:nth-child(2) { height: max(265px, min(56svh, 100svh - 350px, 600px)); z-index: 1; }
+main { max-width: 1180px; margin: 0 auto; padding: 72px 20px 40px; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.5rem); text-align: center; }
+ul { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 44px 28px; }
+li { text-align: center; }
+li img { width: 220px; height: 220px; -webkit-mask: linear-gradient(#000 78%, transparent); mask: linear-gradient(#000 78%, transparent); }
+li h3 { font-size: 1.45rem; }
+li p { margin: 6px auto 0; max-width: 17.5em; }
+li .title { color: #b9a98f; margin-top: 2px; }
+li .motto { font-style: italic; color: #f0c670; }
+.story { background: linear-gradient(#120d0a, #120d0a99 30%, #120d0a99 70%, #120d0a), url(img/hall2.jpg) 50% 45% / cover; padding: 130px 20px; text-align: center; }
+.story p { max-width: 37em; margin: 20px auto 0; font-size: 1.12rem; text-shadow: 0 1px 8px #000; }
+footer { padding: 30px 20px 60px; text-align: center; color: #b9a98f; }
+footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 30px; margin-bottom: 14px; }
+@media (max-width: 700px) {
+  .team img { height: 58vw; margin: 0 -11vw; }
+  .team img:nth-child(2) { height: 74vw; }
+  main { padding: 48px 14px 20px; }
+  ul { grid-template-columns: 1fr 1fr; gap: 34px 14px; }
+  li { font-size: 15px; line-height: 1.45; }
+  li img { width: 150px; height: 150px; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="words"><img src="img/logo.png" alt="" width="360" height="360"><h1>MOBALL LEAGUE</h1>
+<p>Three heroes a side. One enchanted ball. First to ten goals.</p>
+<p class="soon">Coming soon to Android and iPhone</p></div>
+<div class="team"><img src="img/seko.png" alt="Seko"><img src="img/ragor.png" alt="Ragor"><img src="img/garran.png" alt="Garran"></div>
+</header>
+<main><h2>EVERY HERO PLAYS A DIFFERENT GAME</h2>
+<ul>
+<li><img src="img/seko.png" alt="" width="512" height="512" loading="lazy">
+<h3>SEKO</h3><p class="title">The Chainbreaker</p><p>Throws a chain and pulls in whatever it catches: a rival, a team-mate or the ball itself.</p><p class="motto">“Nobody escapes the chain.”</p></li>
+<li><img src="img/garran.png" alt="" width="512" height="512" loading="lazy">
+<h3>GARRAN</h3><p class="title">The Ironwall</p><p>Splits the ground and raises a wall that stops bodies, shots and arrows.</p><p class="motto">“You shall go no further.”</p></li>
+<li><img src="img/elowen.png" alt="" width="512" height="512" loading="lazy">
+<h3>ELOWEN</h3><p class="title">The Longshot</p><p>Looses an arrow that pins a rival longer the further it flies.</p><p class="motto">“One shot is enough.”</p></li>
+<li><img src="img/theron.png" alt="" width="512" height="512" loading="lazy">
+<h3>THERON</h3><p class="title">The Recall</p><p>Throws his hat at a rival, then drags them back to where it landed.</p><p class="motto">“You can run. The mark stays.”</p></li>
+<li><img src="img/sairu.png" alt="" width="512" height="512" loading="lazy">
+<h3>SAIRU</h3><p class="title">The Shadowbound</p><p>Blinks through walls and back again, and can bring the ball home with him.</p><p class="motto">“Never chase a shadow.”</p></li>
+<li><img src="img/eira.png" alt="" width="512" height="512" loading="lazy">
+<h3>EIRA</h3><p class="title">The Veilwalker</p><p>Trades places with a rival, or with the ball.</p><p class="motto">“You were standing where I needed to be.”</p></li>
+<li><img src="img/ragor.png" alt="" width="512" height="512" loading="lazy">
+<h3>RAGOR</h3><p class="title">The Lion of Ruin</p><p>Picks up the nearest hero, friend or foe, and throws them across the pitch.</p><p class="motto">“I decide where you land.”</p></li>
+<li><img src="img/bramor.png" alt="" width="512" height="512" loading="lazy">
+<h3>BRAMOR</h3><p class="title">The Unstoppable</p><p>Curls up in his armour and rolls straight through the other team.</p><p class="motto">“Nothing stands in my way.”</p></li>
+</ul></main>
+<section class="story"><h2>WHY FOOTBALL?</h2><p>Once the world was ordinary. Then a Wizard appeared, and with him, magic. He enchanted a ball, set an enchanted goal at each end of the arena, and gave a power to everyone willing to play. Now crowds fill the stands, kingdoms cheer their champions and legends are born. Why the Wizard wants all that VIS, no one knows.</p></section>
+<footer><nav><a href="https://hsncnhema.github.io/moball-privacy/support/">Support</a><a href="https://hsncnhema.github.io/moball-privacy/">Privacy policy</a><a href="https://hsncnhema.github.io/moball-privacy/delete/">Delete account</a><a href="mailto:hello@moballleague.com">hello@moballleague.com</a></nav>
+2026 PerseveranceStudio</footer>
+</body>
+</html>
