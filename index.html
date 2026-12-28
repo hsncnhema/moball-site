@@ -35,8 +35,8 @@ a { color: #f0c670; }
 .team img:nth-child(2) { height: max(265px, min(56svh, 100svh - 350px, 600px)); z-index: 1; }
 main { max-width: 1320px; margin: 0 auto; padding: 72px 20px 40px; }
 h2 { font-size: clamp(1.6rem, 4vw, 2.5rem); text-align: center; }
-ul { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 48px 24px; }
-li { text-align: center; }
+ul { list-style: none; margin: 40px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 48px 24px; }
+li { text-align: center; width: calc((100% - 72px) / 4); }
 li img { width: 220px; height: 220px; -webkit-mask: linear-gradient(#000 78%, transparent); mask: linear-gradient(#000 78%, transparent); }
 li h3 { font-size: 1.45rem; }
 li p { margin: 6px auto 0; max-width: 17.5em; }
@@ -49,14 +49,13 @@ footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 3
 footer .social { font: 700 1.15rem/1.4 Cinzel, Georgia, serif; margin-bottom: 26px; }
 footer .social a { text-decoration: none; padding: 6px 0; }
 footer .social a:hover, footer .social a:focus-visible { text-decoration: underline; }
-@media (max-width: 1100px) { ul { grid-template-columns: 1fr 1fr; gap: 44px 28px; } }
+@media (max-width: 1100px) { ul { gap: 44px 28px; } li { width: calc((100% - 28px) / 2); } }
 @media (max-width: 700px) {
   .team img { height: 58vw; margin: 0 -11vw; }
   .team img:nth-child(2) { height: 74vw; }
   main { padding: 48px 14px 20px; }
-  ul { grid-template-columns: 1fr 1fr; gap: 34px 14px; }
-  li { font-size: 15px; line-height: 1.45; }
-  li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  ul { gap: 34px 14px; }
+  li { width: calc((100% - 14px) / 2); font-size: 15px; line-height: 1.45; }
   li img { width: 150px; height: 150px; }
   footer .social { display: grid; grid-template-columns: auto auto; gap: 8px 44px; }
 }
@@ -91,6 +90,8 @@ footer .social a:hover, footer .social a:focus-visible { text-decoration: underl
 <h3>BELL-A HÜLYA</h3><p class="title">The Stormringer</p><p>Rings her bell, and lightning strikes every rival still on their feet.</p><p class="motto">“When I ring, the sky answers.”</p></li>
 <li><img src="img/walburga.png" alt="" width="512" height="512" loading="lazy">
 <h3>WALBURGA</h3><p class="title">The Last Remedy</p><p>Strikes the ground with her stick, and every team-mate still on their feet is healed.</p><p class="motto">“Death can wait. I’m busy.”</p></li>
+<li><img src="img/kuno.png" alt="" width="512" height="512" loading="lazy">
+<h3>KUNO</h3><p class="title">The Unseen Hand</p><p>Vanishes while he sprints, and sends his shadow to steal the ball, or an item from a rival’s pocket.</p><p class="motto">“Check your pockets.”</p></li>
 </ul></main>
 <section class="story"><h2>WHY FOOTBALL?</h2><p>Once the world was ordinary. Then a Wizard appeared, and with him, magic. He enchanted a ball, set an enchanted goal at each end of the arena, and gave a power to everyone willing to play. Now crowds fill the stands, kingdoms cheer their champions and legends are born. Why the Wizard wants all that VIS, no one knows.</p></section>
 <footer><nav class="social" aria-label="Follow us"><a href="https://www.instagram.com/moballleague">Instagram</a><a href="https://www.tiktok.com/@moball.league">TikTok</a><a href="https://www.youtube.com/@MoballLeague">YouTube</a><a href="https://www.facebook.com/profile.php?id=61595229514896">Facebook</a></nav>
